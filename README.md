@@ -9,6 +9,18 @@ TuniSaid turns 999 Tunisian proverbs into cultural explanations, short stories, 
 - **Backend:** asynchronous **FastAPI** service, SQLite persistence; vanilla JS web front end; retrieval under 100 ms.
 - **My role (Ahmed Zribi):** architecture, backend and RAG/LLM pipeline. The repository was published by a teammate from shared code.
 
+## Demo
+
+![TuniSaid demo (3× speed)](docs/demo/tunisaid-demo.gif)
+
+*Full 74-second demo: [docs/demo/tunisaid-demo.mp4](docs/demo/tunisaid-demo.mp4)*
+
+| Home | Generated illustration |
+| --- | --- |
+| ![Home](docs/demo/home.png) | ![SDXL illustration](docs/demo/illustration.png) |
+| **CLIP image-text alignment** | **Multilingual analysis & story** |
+| ![CLIP score](docs/demo/clip-score.png) | ![Analysis](docs/demo/analysis.png) |
+
 **Team:** Ahmed Zribi · Eya Mziou · [mariemboua](https://github.com/mariemboua)
 
 API keys are read from environment variables (see `.env.example`); none are stored in this repository.
